@@ -3,7 +3,7 @@ umbrelOS can be installed on a Raspberry Pi 5 in a number of configurations. The
 1. [Installing umbrelOS on a microSD card and using an external SSD for storage](#installing-umbrelos-on-a-microsd-card-and-using-an-external-ssd-for-storage)
 2. [Booting umbrelOS directly from NVMe or USB](#booting-from-nvme-or-usb)
 
-## Installing umbrelOS from a microSD card and using an external SSD for storage
+# Installing umbrelOS from a microSD card and using an external SSD for storage
 In this configuration, you will install umbrelOS on a microSD card and then use a separate external SSD to store your data.
 
 ## What you will need
@@ -32,7 +32,7 @@ In this configuration, you will install umbrelOS on a microSD card and then use 
 
 9. And that's it! Wait for a few minutes for umbrelOS to boot up. You can access umbrelOS by navigating to http://umbrel.local on any device connected to the same network.
 
-## Booting directly from NVMe or USB
+# Booting directly from NVMe or USB
 In this configuration, you will install umbrelOS directly on an NVMe drive or USB drive, which will be automatically partitioned to store umbrelOS and your data.
 
 > [!NOTE]
