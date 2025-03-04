@@ -1,5 +1,5 @@
 > [!NOTE]
-> umbrelOS is specifically built for [Umbrel Home](https://umbrel.com/umbrel-home). Support for other devices is best-effort and not guaranteed. Compatibility issues may arise due to the differences in hardware, drivers, and such.
+> umbrelOS is designed for the [Umbrel Home](https://umbrel.com/umbrel-home). Support for other devices is best-effort and not guaranteed. Some features like external storage support and Wi-Fi may not be available - see our [feature comparison](https://github.com/getumbrel/umbrel/wiki/umbrelOS-on-Umbrel-Home-vs.-DIY) for more details.
 
 umbrelOS can be installed on a Raspberry Pi 5 in a number of configurations. The two most common are:
 
