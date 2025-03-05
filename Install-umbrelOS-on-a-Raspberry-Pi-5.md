@@ -19,7 +19,7 @@ In this configuration, you will install umbrelOS directly on an NVMe drive or US
 - Either an NVMe drive + HAT or USB drive (depending on your preference)
 
 ## Steps
-> [!NOTE]
+> [!TIP]
 > If you have an early Raspberry Pi 5 model, you may need to update the bootloader firmware in order to be able to boot from NVMe. If this is the case, please follow the official Raspberry Pi documentation on how to update the bootloader firmware: https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable
 
 1. Download the latest [umbrelOS image](https://download.umbrel.com/release/latest/umbrelos-pi5.img.zip) for Rasberry Pi 5.
