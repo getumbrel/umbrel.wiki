@@ -14,4 +14,4 @@ Making umbrelOS freely available for non-Umbrel Home hardware is our way of supp
 - **umbrelOS on your own hardware**: Opt for this if you’re a DIY enthusiast who enjoys customizing your setup. You’ll get all the core functionality with community support, though some features (like external storage support) are unavailable due to hardware variability.
 
 ## Detailed comparison
-![umbrelOS on Umbrel Home vs DIY hardware](https://github.com/user-attachments/assets/03482abd-baf0-485d-8f50-7d4324b8dbd5)
+![umbrelOS on Umbrel Home vs DIY hardware](https://github.com/user-attachments/assets/f250f12c-82a6-4fc3-8de7-ee586e676331)
