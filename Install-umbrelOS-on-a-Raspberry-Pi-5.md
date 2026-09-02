@@ -1,6 +1,3 @@
-> [!NOTE]
-> umbrelOS is designed for the [Umbrel Home](https://umbrel.com/umbrel-home). Support for other devices is best-effort and not guaranteed. See our [feature comparison](https://github.com/getumbrel/umbrel/wiki/umbrelOS-on-Umbrel-Home-vs.-DIY) for more details.
-
 umbrelOS can be installed on a Raspberry Pi 5 in a number of configurations. The two most common are:
 
 1. **Recommended:** [Installing umbrelOS on the NVMe or USB drive](#installing-umbrelos-on-the-nvme-or-usb-drive)
